@@ -22,17 +22,17 @@ A home owner needs access to beginner-friendly gardening resources and expert gu
 * Logo
 * Navigation 
   1. Home
+  2. About Us
   2. Product
-  3. Services
-  4. Gallery
-  5. Contact
+  3. Gallery
+  4. Contact
 * Facebook Link
 2. Footer
 * Contact Information
 * Footer Navigation
   1. Home
-  2. Product
-  3. Services
+  2. About Us
+  3. Product
   4. Gallery
   5. Contact
   6. FAQ
@@ -40,28 +40,63 @@ A home owner needs access to beginner-friendly gardening resources and expert gu
   8. Terms and Conditions/Policies
 * Copyright
 ### Home
-* Home Banner Section
-  1. Banner Image
-  2. Banner Text
-  3. CTA Button
-* About Section
-  1. About Header
-  2. About Description
-  3. Visit About Button
-* Product
-  1. Category Heading (Popular product)
-  2. Product Card
-     * Product Name
-     * Product Image
-     * Product Description
-     * Visit Product Detail
-  3. Carousel
-* Services
-  1. Services Icons
-  2. Visit Services Button
-* Testimonials
-  1. Testimonials Heading
-  2. Testimonials sections
-     * Name, Position
-     * Image
-     * Testimonials
+1. Home Banner Section
+  * Banner Image
+  * Banner Text
+  * CTA Button
+2. About Section
+  * About Header
+  * About Description
+  * Visit About Button
+3. Product
+  * Category Heading (Popular product)
+  * Product Card
+     1. Product Name
+     2. Product Image
+     3. Product Description
+     4. Visit Product Detail
+  * Carousel
+4. Services
+  * Services Icons
+  * Visit Services Button
+5. Testimonials
+  * Testimonials Heading
+  * Testimonials sections
+     1. Name, Position
+     2. Image
+     3. Testimonials
+### About Us Page
+1. About Heading
+2. About Us Description
+3. Meet Our Team
+4. Experts and Availability
+### Product List Page
+1. Category Heading (Popular product)
+2. Product Card
+   * Product Name
+   * Product Image
+   * Product Description
+   * Visit Product Detail
+3. Visit Category Product List Page
+### Product Detail Page
+1. Product Heading
+2. Product Image
+3. Product Description
+4. Recommended Products
+### Gallery Page
+1. Images
+2. Pagination
+### Contact Page
+1. Contact Address
+2. Contact Forms
+3. Contact Maps 
+### FAQ
+1. FAQ questions
+2. FAQ answers
+### Resources
+1. Resources List
+2. Visit Link
+3. Pagination
+### Terms and Conditions
+1. Headings
+2. Lists 
