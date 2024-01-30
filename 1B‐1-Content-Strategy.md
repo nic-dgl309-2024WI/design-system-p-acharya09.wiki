@@ -23,7 +23,7 @@ A home owner needs access to beginner-friendly gardening resources and expert gu
 * Navigation 
   1. Home
   2. Product
-  3. Blog
+  3. Services
   4. Gallery
   5. Contact
 * Facebook Link
@@ -32,9 +32,36 @@ A home owner needs access to beginner-friendly gardening resources and expert gu
 * Footer Navigation
   1. Home
   2. Product
-  3. Blog
+  3. Services
   4. Gallery
   5. Contact
   6. FAQ
-  7. Terms and Conditions/Policies
+  7. Resources
+  8. Terms and Conditions/Policies
 * Copyright
+### Home
+* Home Banner Section
+  1. Banner Image
+  2. Banner Text
+  3. CTA Button
+* About Section
+  1. About Header
+  2. About Description
+  3. Visit About Button
+* Product
+  1. Category Heading (Popular product)
+  2. Product Card
+     * Product Name
+     * Product Image
+     * Product Description
+     * Visit Product Detail
+  3. Carousel
+* Services
+  1. Services Icons
+  2. Visit Services Button
+* Testimonials
+  1. Testimonials Heading
+  2. Testimonials sections
+     * Name, Position
+     * Image
+     * Testimonials
