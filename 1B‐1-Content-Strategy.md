@@ -9,8 +9,7 @@ Sarah(36) is a graphic designer who recently moved into a new home with a spacio
 ### User Name: David Smith
 David(48) is a professional landscape architect with years of experience designing and creating outdoor spaces for clients. David values expertise and reliability when sourcing plants for his projects, as the success of his designs depends on the health and longevity of the plant materials.
 ## Need Statements
-A landscape architect needs a reliable source for high-quality, specialty plants to incorporate into his landscape designs, so that he can ensure the visual appeal and longevity of his projects.
-
+A landscape architect needs a reliable source for high-quality, specialty plants to incorporate into his landscape designs, so that he can ensure the visual appeal and longevity of his projects.  
 A home owner needs access to beginner-friendly gardening resources and expert guidance on plant selection and care, so that she can confidently create a beautiful and sustainable garden space to relax and unwind in her new home.
 ## Call to Actions
 * Expand Customer Base: Let's Get Growing
