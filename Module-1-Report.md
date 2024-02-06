@@ -10,3 +10,7 @@
 * Missing content: Not all content which are in the website is present. There are incomplete or missing sections.
 * Sitemap: Sitemap needs clarification or restructuring for better understanding.
 ## Revisions
+* Addressed missing content by adding services and gift certificates to the website.
+* Improved sitemap for better clarity and understanding.
+## Reflection
+Through this project, I've learned the importance of thoroughness in content creation and organization.
