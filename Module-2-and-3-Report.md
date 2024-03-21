@@ -17,5 +17,5 @@
 * Aligned content according to browser sizes
 * Classes added in spacing and container page
 * Applied layout, typography and color to the portfolio website
-
- 
+## Reflection
+Learned more about design system and its implementation on website
