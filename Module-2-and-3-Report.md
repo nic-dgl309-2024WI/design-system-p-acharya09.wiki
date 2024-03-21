@@ -13,5 +13,9 @@
 * In spacing and Layout, no classes is present
 ## Revisions
 * Completed about me page as required
+* Added padding to the side navigation and changed the style
+* Aligned content according to browser sizes
+* Classes added in spacing and container page
+* Applied layout, typography and color to the portfolio website
 
  
