@@ -5,3 +5,13 @@
 * Create a design system template for typography and color
 * Define layout structures, spacing, and containers and create design system template
 * Apply layout, typography, and color to the portfolio website (about me)
+## Feedback
+* Incomplete about me page (Needs styling according to design system template choices)
+* Add padding to the side navigation
+* Center the content and ensure responsiveness to different browser sizes
+* Missing information on colours and typography pages
+* In spacing and Layout, no classes is present
+## Revisions
+* Completed about me page as required
+
+ 
