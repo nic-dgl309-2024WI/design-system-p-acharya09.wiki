@@ -38,3 +38,12 @@
 * Layout adjustments
 * Refactor code and changes in style like color, margin, padding and so on
 * Implemented BEM and namespaces for outback nursery website
+## Tests
+### Link Check
+<img width="1398" alt="Test 1" src="https://github.com/nic-dgl309-2024WI/design-system-p-acharya09/assets/56748540/3c83d9ce-eb06-42fc-aab2-3849ff7b6f77">
+### HTML Validator
+<img width="1372" alt="Test 2" src="https://github.com/nic-dgl309-2024WI/design-system-p-acharya09/assets/56748540/e4dede31-b34b-4c06-8aa3-e14472324159">
+### CSS Validator
+<img width="1379" alt="Test 3" src="https://github.com/nic-dgl309-2024WI/design-system-p-acharya09/assets/56748540/9376c5fe-88fa-4484-80fc-10a803c80f01">
+### Lighthouse Test (Performance)
+<img width="687" alt="Lighthouse Test" src="https://github.com/nic-dgl309-2024WI/design-system-p-acharya09/assets/56748540/53ecb4bf-bbe0-4005-8e60-b18a03e449b1">
